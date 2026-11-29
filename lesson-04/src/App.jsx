@@ -4,6 +4,7 @@ import Footer from "./components/Footer.jsx";
 import MovieList from "./components/MovieList.jsx";
 import { movies } from "./data/movies.js";
 
+
 function App() {
   const [onlyAvailable, setOnlyAvailable] = useState(false);
   const [selectedGenre, setSelectedGenre] = useState("all");
