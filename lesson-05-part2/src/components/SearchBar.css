@@ -46,3 +46,20 @@
   border-color: var(--accent);
   background: var(--accent-soft);
 }
+
+.search-bar__wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-bar__wrap .search-bar__clear {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.search-bar__wrap .search-bar__input {
+  width: 100%;
+}

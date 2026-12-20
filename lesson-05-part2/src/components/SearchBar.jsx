@@ -12,13 +12,23 @@ function SearchBar({
     <div className="search-bar">
       <label className="search-bar__field search-bar__field--grow">
         <span className="search-bar__label">חיפוש</span>
-        <input
-          className={query ? "search-bar__input search-bar__input--active" : "search-bar__input"}
-          type="text"
-          placeholder="שם הסרט..."
-          value={query}
+        <div className="search-bar__wrap">
+          <input
+            className={query ? "search-bar__input search-bar__input--active" : "search-bar__input"}
+            type="text"
+            placeholder="שם הסרט..."
+            value={query}
           onChange={e => onQueryChange(e.target.value)}
         />
+        {query && (
+        <button className="search-bar__clear" 
+        type="button"
+        onClick={() => onQueryChange("")}
+        >
+          x
+        </button>
+        )}
+        </div>
       </label>
 
       <label className="search-bar__field">
