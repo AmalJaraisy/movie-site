@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router";
 import MovieList from "../components/MovieList.jsx";
+import GenresNav from "../components/GenresNav.jsx";
 
 function GenrePage({ movies }) {
   const { name } = useParams();
@@ -8,6 +9,9 @@ function GenrePage({ movies }) {
 
   if (genreMovies.length === 0) {
     return (
+        <>
+          <GenresNav movies={movies} />
+        
       <section className="page__intro">
         <h1>הז'אנר לא נמצא</h1>
         <p>אין בקטלוג סרטים בז'אנר {name}.</p>
@@ -16,6 +20,7 @@ function GenrePage({ movies }) {
           → לכל הז'אנרים
         </Link>
       </section>
+      </>
     );
   }
 
