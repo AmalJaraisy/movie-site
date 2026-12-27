@@ -20,6 +20,7 @@ function AddMovieForm({ onAdd }) {
   }
 
   function handleSubmit(e) {
+    e.preventDefault();
     if (form.title.trim() === "") {
       setError("כתבו את שם הסרט");
       return;
